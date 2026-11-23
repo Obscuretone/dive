@@ -13,13 +13,19 @@ Laravel API for tasks, subtasks, and Mistral-powered task splitting.
 
 ## Development
 
+Follow the [MariaDB setup in the project README](../README.md#backend-setup).
+With `.env` configured for the local `dive` schema, run these commands here.
+
 ```bash
-touch database/database.sqlite
-DB_CONNECTION=sqlite DB_DATABASE="$PWD/database/database.sqlite" php artisan migrate
-DB_CONNECTION=sqlite DB_DATABASE="$PWD/database/database.sqlite" php artisan serve --host=127.0.0.1 --port=8080
+php artisan migrate
+php artisan serve --host=127.0.0.1 --port=8080
 ```
 
 ## Tests
+
+Set up the separate `dive_test` schema and user as described in the
+[project README](../README.md#checks). Feature tests recreate tables in that
+schema.
 
 ```bash
 php artisan test

@@ -4,6 +4,7 @@
 .env
 .env.*
 !.env.example
+!backend/.env.testing.example
 
 # Node
 node_modules/
